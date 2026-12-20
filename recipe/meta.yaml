@@ -3,7 +3,7 @@
 
 package:
   name: r-waffle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e650803b4ec3c6a0aca02b1d9430d23d603d86f9782d90b96f698a6b692de09f
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
